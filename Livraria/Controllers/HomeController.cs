@@ -1,5 +1,5 @@
-using Livraria.Models;
 using Microsoft.AspNetCore.Mvc;
+using Livraria.Models;
 using System.Diagnostics;
 
 namespace Livraria.Controllers
@@ -8,6 +8,11 @@ namespace Livraria.Controllers
     {
         public IActionResult Index()
         {
+            if (HttpContext.Session.GetString("UsuarioNome") is null)
+            {
+                return RedirectToAction("Login", "Conta");
+            }
+
             return View();
         }
 
