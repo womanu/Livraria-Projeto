@@ -1,22 +1,20 @@
--- Cria o banco da livraria
-CREATE DATABASE dblivraria;
-USE dblivraria;
+create database dbLivraria;
+use dbLivraria;
 
--- Tabela dos usuários (login)
-CREATE TABLE login (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    nome VARCHAR(100) NOT NULL,
-    email VARCHAR(150) NOT NULL UNIQUE,
-    senha VARCHAR(255) NULL,
-    senhahash VARCHAR(255) NOT NULL
+create table login (
+	id int primary key auto_increment,
+    nome varchar(150) not null,
+    email varchar(150) unique not null,
+    senha varchar(100) null,
+    senhahash varchar(250) not null
+); 
+
+describe login;
+
+create table livro (
+	id int primary key auto_increment,
+    isbn varchar(20) not null unique,
+    nome varchar(150) not null,
+    descricao text,
+    valor decimal(10, 2) not null
 );
-
--- Tabela dos livros
-CREATE TABLE livro (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    isbn VARCHAR(20) NOT NULL UNIQUE,
-    nome VARCHAR(150) NOT NULL,
-    descricao TEXT NULL,
-    valor DECIMAL(10,2) NOT NULL
-);
-
