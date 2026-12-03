@@ -19,3 +19,4 @@ CREATE TABLE livro (
     descricao TEXT NULL,
     valor DECIMAL(10,2) NOT NULL
 );
+
