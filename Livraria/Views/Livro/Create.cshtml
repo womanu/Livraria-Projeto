@@ -3,7 +3,53 @@
     ViewData["Title"] = "Cadastrar Livro";
 }
 
-<div class="row justify-content-center">
+<style>
+    .cadastro-livro-rosa {
+        background-color: #ffffff;
+        color: #d63384;
+    }
+
+        .cadastro-livro-rosa .form-label {
+            color: #d63384;
+        }
+
+        .cadastro-livro-rosa .form-control {
+            background-color: #ffffff;
+            border-color: #f3a6c8;
+            color: #d63384;
+        }
+
+            .cadastro-livro-rosa .form-control:focus {
+                background-color: #ffffff;
+                border-color: #d63384;
+                color: #d63384;
+                box-shadow: 0 0 0 0.25rem rgba(214, 51, 132, 0.25);
+            }
+
+    .btn-rosa {
+        background-color: #d63384;
+        border-color: #d63384;
+        color: #ffffff;
+    }
+
+        .btn-rosa:hover,
+        .btn-rosa:focus {
+            background-color: #b02a6f;
+            border-color: #b02a6f;
+            color: #ffffff;
+        }
+
+    .link-rosa {
+        color: #d63384;
+    }
+
+        .link-rosa:hover,
+        .link-rosa:focus {
+            color: #b02a6f;
+        }
+</style>
+
+<div class="row justify-content-center cadastro-livro-rosa p-4 rounded">
     <div class="col-md-6">
         <h1 class="mb-4">Cadastrar Livro</h1>
 
@@ -34,8 +80,8 @@
                 <span asp-validation-for="Valor" class="text-danger"></span>
             </div>
 
-            <button type="submit" class="btn btn-success">Salvar</button>
-            <a asp-controller="Home" asp-action="Index" class="btn btn-link">Voltar</a>
+            <button type="submit" class="btn btn-rosa">Salvar</button>
+            <a asp-controller="Home" asp-action="Index" class="btn btn-link link-rosa">Voltar</a>
         </form>
     </div>
 </div>
