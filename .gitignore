@@ -403,3 +403,6 @@ FodyWeavers.xsd
 # Additional files built by Visual Studio
 
 # End of https://www.toptal.com/developers/gitignore/api/visualstudio
+
+# Configurações locais com a senha do banco: não enviar ao GitHub
+appsettings.Development.json
